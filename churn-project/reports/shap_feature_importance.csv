@@ -1,0 +1,55 @@
+feature,mean_abs_shap,direction_corr,original_feature,direction
+Contract_Month-to-month,0.53120863,0.9984237337809002,Contract,increases churn
+tenure,0.49318758,-0.8831165234335081,tenure,reduces churn
+InternetService_Fiber optic,0.27530798,0.9809283149507256,InternetService,increases churn
+OnlineSecurity_No,0.22056687,0.9906999425158604,OnlineSecurity,increases churn
+Contract_Two year,0.17269965,-0.9915661310490519,Contract,reduces churn
+PaymentMethod_Electronic check,0.16380243,0.9870962058255836,PaymentMethod,increases churn
+TechSupport_No,0.1490988,0.9836568316057533,TechSupport,increases churn
+PaperlessBilling_No,0.09988816,-0.9771387981254326,PaperlessBilling,reduces churn
+avg_monthly_spend,0.092103966,0.7141170034917822,avg_monthly_spend,increases churn
+MonthlyCharges,0.08558792,0.7590460205719047,MonthlyCharges,increases churn
+MultipleLines_No,0.08028805,-0.9870001022910846,MultipleLines,reduces churn
+InternetService_No,0.058522683,-0.9828391289668611,InternetService,reduces churn
+StreamingMovies_Yes,0.054706182,0.9907031595150273,StreamingMovies,increases churn
+StreamingTV_Yes,0.049163315,0.9940853713071888,StreamingTV,increases churn
+OnlineBackup_No,0.040304802,0.9215859750751729,OnlineBackup,increases churn
+Dependents_No,0.030168505,0.9207314913536302,Dependents,increases churn
+TotalCharges,0.029256834,-0.2874400115450127,TotalCharges,reduces churn
+Contract_One year,0.027392589,0.8922039293360038,Contract,increases churn
+SeniorCitizen_No,0.014401128,-0.9775391707561328,SeniorCitizen,reduces churn
+TechSupport_Yes,0.006659575,-0.6430223394264185,TechSupport,reduces churn
+is_autopay_No,0.003102561,0.6003032099029466,is_autopay,increases churn
+gender_Female,0.0025383916,-0.6912615830595781,gender,reduces churn
+num_services,0.002163364,0.17193593860303238,num_services,increases churn
+PaymentMethod_Credit card (automatic),0.0021461064,-0.3373239371979163,PaymentMethod,reduces churn
+InternetService_DSL,0.0017077011,-0.5767443554059879,InternetService,reduces churn
+MultipleLines_No phone service,0.0,,MultipleLines,reduces churn
+Partner_No,0.0,,Partner,reduces churn
+Partner_Yes,0.0,,Partner,reduces churn
+Dependents_Yes,0.0,,Dependents,reduces churn
+PhoneService_No,0.0,,PhoneService,reduces churn
+SeniorCitizen_Yes,0.0,,SeniorCitizen,reduces churn
+PhoneService_Yes,0.0,,PhoneService,reduces churn
+MultipleLines_Yes,0.0,,MultipleLines,reduces churn
+gender_Male,0.0,,gender,reduces churn
+OnlineBackup_Yes,0.0,,OnlineBackup,reduces churn
+OnlineSecurity_No internet service,0.0,,OnlineSecurity,reduces churn
+OnlineSecurity_Yes,0.0,,OnlineSecurity,reduces churn
+OnlineBackup_No internet service,0.0,,OnlineBackup,reduces churn
+StreamingMovies_No internet service,0.0,,StreamingMovies,reduces churn
+StreamingMovies_No,0.0,,StreamingMovies,reduces churn
+StreamingTV_No internet service,0.0,,StreamingTV,reduces churn
+StreamingTV_No,0.0,,StreamingTV,reduces churn
+TechSupport_No internet service,0.0,,TechSupport,reduces churn
+DeviceProtection_No,0.0,,DeviceProtection,reduces churn
+DeviceProtection_No internet service,0.0,,DeviceProtection,reduces churn
+DeviceProtection_Yes,0.0,,DeviceProtection,reduces churn
+PaymentMethod_Bank transfer (automatic),0.0,,PaymentMethod,reduces churn
+PaperlessBilling_Yes,0.0,,PaperlessBilling,reduces churn
+tenure_group_0-12m,0.0,,tenure_group,reduces churn
+PaymentMethod_Mailed check,0.0,,PaymentMethod,reduces churn
+tenure_group_13-24m,0.0,,tenure_group,reduces churn
+tenure_group_25-48m,0.0,,tenure_group,reduces churn
+tenure_group_49-72m,0.0,,tenure_group,reduces churn
+is_autopay_Yes,0.0,,is_autopay,reduces churn
